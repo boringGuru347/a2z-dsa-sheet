@@ -1,0 +1,3827 @@
+[
+  {
+    "stepNo": 1,
+    "stepTitle": "Learn the basics",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Things to Know in C++/Java/Python or any language",
+        "problems": [
+          {
+            "id": "s1-sub1-p1",
+            "title": "User Input / Output",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": {
+              "C++": "https://www.geeksforgeeks.org/problems/c-input-output2432/1",
+              "Java": "https://www.geeksforgeeks.org/problems/java-inputoutput0118/1"
+            }
+          },
+          {
+            "id": "s1-sub1-p2",
+            "title": "Data Types",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/data-type_8357232"
+          },
+          {
+            "id": "s1-sub1-p3",
+            "title": "If Else statements",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/java-if-else-decision-making0924/0",
+            "cnLink": "https://www.naukri.com/code360/problems/if-else-decision-making_8357235"
+          },
+          {
+            "id": "s1-sub1-p4",
+            "title": "Switch Statement",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/java-switch-case-statement3529/1"
+          },
+          {
+            "id": "s1-sub1-p5",
+            "title": "What are arrays, strings?",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null
+          },
+          {
+            "id": "s1-sub1-p6",
+            "title": "For loops",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null
+          },
+          {
+            "id": "s1-sub1-p7",
+            "title": "While loops",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/while-loop-printtable-java/1"
+          },
+          {
+            "id": "s1-sub1-p8",
+            "title": "Functions (Pass by Reference and Value)",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/pass-by-reference-and-value/1"
+          },
+          {
+            "id": "s1-sub1-p9",
+            "title": "Time Complexity [Learn Basics, and then analyse in next Steps]",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Build-up Logical Thinking",
+        "problems": [
+          {
+            "id": "s1-sub2-p1",
+            "title": "Pattern 1",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/n-forest_6570177"
+          },
+          {
+            "id": "s1-sub2-p2",
+            "title": "Pattern 2",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/n-2-forest_6570178"
+          },
+          {
+            "id": "s1-sub2-p3",
+            "title": "Pattern 3",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/n-triangles_6573689"
+          },
+          {
+            "id": "s1-sub2-p4",
+            "title": "Pattern 4",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/triangle_6573690"
+          },
+          {
+            "id": "s1-sub2-p5",
+            "title": "Pattern 5",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/seeding_6581892"
+          },
+          {
+            "id": "s1-sub2-p6",
+            "title": "Pattern 6",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/reverse-number-triangle_6581889"
+          },
+          {
+            "id": "s1-sub2-p7",
+            "title": "Pattern 7",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/star-triangle_6573671"
+          },
+          {
+            "id": "s1-sub2-p8",
+            "title": "Pattern 8",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/reverse-star-triangle_6573685"
+          },
+          {
+            "id": "s1-sub2-p9",
+            "title": "Pattern 9",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/star-diamond_6573686"
+          },
+          {
+            "id": "s1-sub2-p10",
+            "title": "Pattern 10",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/rotated-triangle_6573688"
+          },
+          {
+            "id": "s1-sub2-p11",
+            "title": "Pattern 11",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/binary-number-triangle_6581890"
+          },
+          {
+            "id": "s1-sub2-p12",
+            "title": "Pattern 12",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/number-crown_6581894"
+          },
+          {
+            "id": "s1-sub2-p13",
+            "title": "Pattern 13",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/increasing-number-triangle_6581893"
+          },
+          {
+            "id": "s1-sub2-p14",
+            "title": "Pattern 14",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/increasing-letter-triangle_6581897"
+          },
+          {
+            "id": "s1-sub2-p15",
+            "title": "Pattern 15",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/reverse-letter-triangle_6581906"
+          },
+          {
+            "id": "s1-sub2-p16",
+            "title": "Pattern 16",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/alpha-ramp_6581888"
+          },
+          {
+            "id": "s1-sub2-p17",
+            "title": "Pattern 17",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/alpha-hill_6581921"
+          },
+          {
+            "id": "s1-sub2-p18",
+            "title": "Pattern 18",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/alpha-triangle_6581429"
+          },
+          {
+            "id": "s1-sub2-p19",
+            "title": "Pattern 19",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/symmetric-void_6581919"
+          },
+          {
+            "id": "s1-sub2-p20",
+            "title": "Pattern 20",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/symmetry_6581914"
+          },
+          {
+            "id": "s1-sub2-p21",
+            "title": "Pattern 21",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/ninja-and-the-star-pattern-i_6581920"
+          },
+          {
+            "id": "s1-sub2-p22",
+            "title": "Pattern 22",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/ninja-and-the-number-pattern-i_6581959"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "Learn STL/Java-Collections or similar thing in your\n            language",
+        "problems": [
+          {
+            "id": "s1-sub3-p1",
+            "title": "C++ STL",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.youtube.com/watch?v=RRVYpIET_RU"
+          },
+          {
+            "id": "s1-sub3-p2",
+            "title": "Java Collections",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null
+          }
+        ]
+      },
+      {
+        "subStepNo": 4,
+        "subStepTitle": "Know Basic Maths",
+        "problems": [
+          {
+            "id": "s1-sub4-p1",
+            "title": "Count Digits",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/count-digits5716/1"
+          },
+          {
+            "id": "s1-sub4-p2",
+            "title": "Reverse a Number",
+            "difficulty": "Easy",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/reverse-digit0316/1"
+          },
+          {
+            "id": "s1-sub4-p3",
+            "title": "Check Palindrome",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/palindrome-number/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/palindrome0746/1"
+          },
+          {
+            "id": "s1-sub4-p4",
+            "title": "GCD Or HCF",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/lcm-and-gcd4516/1"
+          },
+          {
+            "id": "s1-sub4-p5",
+            "title": "Armstrong Numbers",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/armstrong-number/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/armstrong-numbers2727/1"
+          },
+          {
+            "id": "s1-sub4-p6",
+            "title": "Print all Divisors",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/sum-of-all-divisors-from-1-to-n4738/1"
+          },
+          {
+            "id": "s1-sub4-p7",
+            "title": "Check for Prime",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/prime-number2314/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 5,
+        "subStepTitle": "Learn Basic Recursion",
+        "problems": [
+          {
+            "id": "s1-sub5-p1",
+            "title": "Print name N times using recursion",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/print-gfg-n-times/1"
+          },
+          {
+            "id": "s1-sub5-p2",
+            "title": "Print 1 to N using recursion",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/print-1-to-n-without-using-loops-1587115620/1"
+          },
+          {
+            "id": "s1-sub5-p3",
+            "title": "Print N to 1 using recursion",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/print-n-to-1-without-loop/1"
+          },
+          {
+            "id": "s1-sub5-p4",
+            "title": "Sum of first N numbers",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/sum-of-series2811/1"
+          },
+          {
+            "id": "s1-sub5-p5",
+            "title": "Factorial of N numbers",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/factorial5739/1"
+          },
+          {
+            "id": "s1-sub5-p6",
+            "title": "Reverse an array",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/reverse-an-array/0"
+          },
+          {
+            "id": "s1-sub5-p7",
+            "title": "Check if a string is palindrome or not",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/valid-palindrome/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/palindrome-string0817/1"
+          },
+          {
+            "id": "s1-sub5-p8",
+            "title": "Fibonacci Number",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/fibonacci-number/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/print-first-n-fibonacci-numbers1002/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 6,
+        "subStepTitle": "Learn Basic Hashing",
+        "problems": [
+          {
+            "id": "s1-sub6-p1",
+            "title": "Hashing Theory",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": null
+          },
+          {
+            "id": "s1-sub6-p2",
+            "title": "Counting frequencies of array elements",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/frequency-of-array-elements-1587115620/0"
+          },
+          {
+            "id": "s1-sub6-p3",
+            "title": "Find the highest/lowest frequency element",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/frequency-of-the-most-frequent-element/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/top-k-frequent-elements-in-array/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 2,
+    "stepTitle": "Learn Important Sorting Techniques",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Sorting-I",
+        "problems": [
+          {
+            "id": "s2-sub1-p1",
+            "title": "Selection Sort",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/selection-sort/1"
+          },
+          {
+            "id": "s2-sub1-p2",
+            "title": "Bubble Sort",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/bubble-sort/1"
+          },
+          {
+            "id": "s2-sub1-p3",
+            "title": "Insertion Sort",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/insertion-sort/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Sorting-II",
+        "problems": [
+          {
+            "id": "s2-sub2-p1",
+            "title": "Merge Sort",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/merge-sort/1"
+          },
+          {
+            "id": "s2-sub2-p2",
+            "title": "Recursive Bubble Sort",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/bubble-sort/1"
+          },
+          {
+            "id": "s2-sub2-p3",
+            "title": "Recursive Insertion Sort",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/insertion-sort/1"
+          },
+          {
+            "id": "s2-sub2-p4",
+            "title": "Quick Sort",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/quick-sort/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 3,
+    "stepTitle": "Solve Problems on Arrays [Easy -> Medium -> Hard]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Easy",
+        "problems": [
+          {
+            "id": "s3-sub1-p1",
+            "title": "Largest Element in an Array",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1"
+          },
+          {
+            "id": "s3-sub1-p2",
+            "title": "Second Largest Element in an Array without sorting",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/second-largest3735/1"
+          },
+          {
+            "id": "s3-sub1-p3",
+            "title": "Check if the array is sorted",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1"
+          },
+          {
+            "id": "s3-sub1-p4",
+            "title": "Remove duplicates from Sorted array",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/remove-duplicate-elements-from-sorted-array/1"
+          },
+          {
+            "id": "s3-sub1-p5",
+            "title": "Left Rotate an array by one place",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1"
+          },
+          {
+            "id": "s3-sub1-p6",
+            "title": "Left rotate an array by D places",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/rotate-array/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1"
+          },
+          {
+            "id": "s3-sub1-p7",
+            "title": "Move Zeros to end",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/move-zeroes/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1"
+          },
+          {
+            "id": "s3-sub1-p8",
+            "title": "Linear Search",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/who-will-win-1587115621/1"
+          },
+          {
+            "id": "s3-sub1-p9",
+            "title": "Find the Union",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1"
+          },
+          {
+            "id": "s3-sub1-p10",
+            "title": "Find missing number in an array",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/missing-number/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1"
+          },
+          {
+            "id": "s3-sub1-p11",
+            "title": "Maximum Consecutive Ones",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/max-consecutive-ones/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximize-number-of-1s0905/1"
+          },
+          {
+            "id": "s3-sub1-p12",
+            "title": "Find the number that appears once, and other numbers twice.",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/single-number/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-unique-number/1"
+          },
+          {
+            "id": "s3-sub1-p13",
+            "title": "Longest subarray with given sum K(positives)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "cnLink": "https://www.naukri.com/code360/problems/longest-subarray-with-sum-k_6682399"
+          },
+          {
+            "id": "s3-sub1-p14",
+            "title": "Longest subarray with sum K (Positives + Negatives)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Medium",
+        "problems": [
+          {
+            "id": "s3-sub2-p1",
+            "title": "2Sum Problem",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/two-sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-all-pairs-whose-sum-is-x5808/1"
+          },
+          {
+            "id": "s3-sub2-p2",
+            "title": "Sort an array of 0's 1's and 2's",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/sort-colors/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s4231/1"
+          },
+          {
+            "id": "s3-sub2-p3",
+            "title": "Majority Element (>n/2 times)",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/majority-element/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/majority-element-1587115620/1"
+          },
+          {
+            "id": "s3-sub2-p4",
+            "title": "Kadane's Algorithm, maximum subarray sum",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/maximum-subarray/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1"
+          },
+          {
+            "id": "s3-sub2-p5",
+            "title": "Print subarray with maximum subarray sum (extended version of above problem)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/max-sum-in-sub-arrays0824/1"
+          },
+          {
+            "id": "s3-sub2-p6",
+            "title": "Stock Buy and Sell",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/buy-stock-2/1"
+          },
+          {
+            "id": "s3-sub2-p7",
+            "title": "Rearrange the array in alternating positive and negative items",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/array-of-alternate-ve-and-ve-nos1401/1"
+          },
+          {
+            "id": "s3-sub2-p8",
+            "title": "Next Permutation",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/next-permutation/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/next-permutation5226/1"
+          },
+          {
+            "id": "s3-sub2-p9",
+            "title": "Leaders in an Array problem",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1"
+          },
+          {
+            "id": "s3-sub2-p10",
+            "title": "Longest Consecutive Sequence in an Array",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/longest-consecutive-sequence/solution/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-consecutive-subsequence2449/1"
+          },
+          {
+            "id": "s3-sub2-p11",
+            "title": "Set Matrix Zeros",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/set-matrix-zeroes/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/make-zeroes4042/1"
+          },
+          {
+            "id": "s3-sub2-p12",
+            "title": "Rotate Matrix by 90 degrees",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/rotate-image/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/rotate-by-90-degree-1587115621/1"
+          },
+          {
+            "id": "s3-sub2-p13",
+            "title": "Print the matrix in spiral manner",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/spiral-matrix/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/spirally-traversing-a-matrix-1587115621/1"
+          },
+          {
+            "id": "s3-sub2-p14",
+            "title": "Count subarrays with given sum",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/subarray-sum-equals-k/",
+            "gfgLink": "https://www.codingninjas.com/codestudio/problems/subarray-sums-i_1467103"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "Hard",
+        "problems": [
+          {
+            "id": "s3-sub3-p1",
+            "title": "Pascal's Triangle",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/pascals-triangle/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/pascal-triangle0652/1"
+          },
+          {
+            "id": "s3-sub3-p2",
+            "title": "Majority Element (n/3 times)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/majority-element-ii/",
+            "gfgLink": null
+          },
+          {
+            "id": "s3-sub3-p3",
+            "title": "3-Sum Problem",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/3sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/three-sum-closest/1"
+          },
+          {
+            "id": "s3-sub3-p4",
+            "title": "4-Sum Problem",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/4sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-all-four-sum-numbers1732/1"
+          },
+          {
+            "id": "s3-sub3-p5",
+            "title": "Largest Subarray with 0 Sum",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/largest-subarray-with-0-sum/1"
+          },
+          {
+            "id": "s3-sub3-p6",
+            "title": "Count number of subarrays with given xor K",
+            "difficulty": "Hard",
+            "lcLink": "https://www.interviewbit.com/problems/subarray-with-given-xor/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/count-subarray-with-given-xor/1"
+          },
+          {
+            "id": "s3-sub3-p7",
+            "title": "Merge Overlapping Subintervals",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/merge-intervals/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/overlapping-intervals--170633/1"
+          },
+          {
+            "id": "s3-sub3-p8",
+            "title": "Merge two sorted arrays without extra space",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/merge-sorted-array/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/merge-two-sorted-arrays-1587115620/1"
+          },
+          {
+            "id": "s3-sub3-p9",
+            "title": "Find the repeating and missing number",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-missing-and-repeating2512/1"
+          },
+          {
+            "id": "s3-sub3-p10",
+            "title": "Count Inversions",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1"
+          },
+          {
+            "id": "s3-sub3-p11",
+            "title": "Reverse Pairs",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/reverse-pairs/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/count-reverse-pairs/1"
+          },
+          {
+            "id": "s3-sub3-p12",
+            "title": "Maximum Product Subarray",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/maximum-product-subarray/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-product-subarray3604/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 4,
+    "stepTitle": "Binary Search [1D, 2D Arrays, Search Space]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "BS on 1D Arrays",
+        "problems": [
+          {
+            "id": "s4-sub1-p1",
+            "title": "Binary Search to find X in sorted array",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-search/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/binary-search-1587115620/1"
+          },
+          {
+            "id": "s4-sub1-p2",
+            "title": "Implement Lower Bound",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/floor-in-a-sorted-array-1587115620/1"
+          },
+          {
+            "id": "s4-sub1-p3",
+            "title": "Implement Upper Bound",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/ceil-the-floor2802/1"
+          },
+          {
+            "id": "s4-sub1-p4",
+            "title": "Search Insert Position",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/search-insert-position/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/search-insert-position-of-k-in-a-sorted-array/1"
+          },
+          {
+            "id": "s4-sub1-p5",
+            "title": "Floor/Ceil in Sorted Array",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.codingninjas.com/codestudio/problems/ceiling-in-a-sorted-array_1825401"
+          },
+          {
+            "id": "s4-sub1-p6",
+            "title": "Find the first or last occurrence of a given number in a sorted array",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/first-and-last-occurrences-of-x3116/1"
+          },
+          {
+            "id": "s4-sub1-p7",
+            "title": "Count occurrences of a number in a sorted array with duplicates",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/number-of-occurrence2259/1"
+          },
+          {
+            "id": "s4-sub1-p8",
+            "title": "Search in Rotated Sorted Array I",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/search-in-a-rotated-array4618/1"
+          },
+          {
+            "id": "s4-sub1-p9",
+            "title": "Search in Rotated Sorted Array II",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/search-in-rotated-array-2/1"
+          },
+          {
+            "id": "s4-sub1-p10",
+            "title": "Find minimum in Rotated Sorted Array",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-element-in-a-sorted-and-rotated-array3611/1"
+          },
+          {
+            "id": "s4-sub1-p11",
+            "title": "Find out how many times has an array been rotated",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/rotation4723/1"
+          },
+          {
+            "id": "s4-sub1-p12",
+            "title": "Single element in a Sorted Array",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-the-element-that-appears-once-in-sorted-array0624/1"
+          },
+          {
+            "id": "s4-sub1-p13",
+            "title": "Find peak element",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/find-peak-element/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/peak-element/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "BS on Answers",
+        "problems": [
+          {
+            "id": "s4-sub2-p1",
+            "title": "Find square root of a number in log n",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/square-root/1"
+          },
+          {
+            "id": "s4-sub2-p2",
+            "title": "Find the Nth root of a number using binary search",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-nth-root-of-m5843/1"
+          },
+          {
+            "id": "s4-sub2-p3",
+            "title": "Koko Eating Bananas",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/koko-eating-bananas/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/koko-eating-bananas/1"
+          },
+          {
+            "id": "s4-sub2-p4",
+            "title": "Minimum days to make M bouquets",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-days-to-make-m-bouquets/1"
+          },
+          {
+            "id": "s4-sub2-p5",
+            "title": "Find the smallest Divisor",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/smallest-divisor/1"
+          },
+          {
+            "id": "s4-sub2-p6",
+            "title": "Capacity to Ship Packages within D Days",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/capacity-to-ship-packages-within-d-days/1"
+          },
+          {
+            "id": "s4-sub2-p7",
+            "title": "Kth Missing Positive Number",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/kth-missing-positive-number/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/k-th-missing-element3635/1"
+          },
+          {
+            "id": "s4-sub2-p8",
+            "title": "Aggressive Cows",
+            "difficulty": "Hard",
+            "lcLink": "https://www.spoj.com/problems/AGGRCOW/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/aggressive-cows/1"
+          },
+          {
+            "id": "s4-sub2-p9",
+            "title": "Book Allocation Problem",
+            "difficulty": "Hard",
+            "lcLink": "https://www.naukri.com/code360/problems/allocate-books_1090540",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1"
+          },
+          {
+            "id": "s4-sub2-p10",
+            "title": "Split array - Largest Sum",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/split-array-largest-sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/split-array-largest-sum--141634/1"
+          },
+          {
+            "id": "s4-sub2-p11",
+            "title": "Painter's partition",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": null
+          },
+          {
+            "id": "s4-sub2-p12",
+            "title": "Minimize Max Distance to Gas Station",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/minimize-max-distance-to-gas-station/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimize-max-distance-to-gas-station/1"
+          },
+          {
+            "id": "s4-sub2-p13",
+            "title": "Median of 2 sorted arrays",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/median-of-2-sorted-arrays-of-different-sizes/1"
+          },
+          {
+            "id": "s4-sub2-p14",
+            "title": "Kth element of 2 sorted arrays",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "BS on 2D Arrays",
+        "problems": [
+          {
+            "id": "s4-sub3-p1",
+            "title": "Find the row with maximum number of 1's",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/row-with-max-1s0023/1"
+          },
+          {
+            "id": "s4-sub3-p2",
+            "title": "Search in a 2 D matrix",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/search-a-2d-matrix/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/search-in-a-matrix17201720/1"
+          },
+          {
+            "id": "s4-sub3-p3",
+            "title": "Search in a row and column wise sorted matrix",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+            "gfgLink": "https://www.codingninjas.com/codestudio/problems/search-in-a-row-wise-and-column-wise-sorted-matrix_839811"
+          },
+          {
+            "id": "s4-sub3-p4",
+            "title": "Find Peak Element (2D Matrix)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/find-a-peak-element-ii/",
+            "gfgLink": "https://www.naukri.com/code360/problems/find-peak-element_7449073"
+          },
+          {
+            "id": "s4-sub3-p5",
+            "title": "Matrix Median",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 5,
+    "stepTitle": "Strings [Basic and Medium]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Basic and Easy String Problems",
+        "problems": [
+          {
+            "id": "s5-sub1-p1",
+            "title": "Remove outermost Paranthesis",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/remove-outermost-parentheses/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/outermost-parentheses/1"
+          },
+          {
+            "id": "s5-sub1-p2",
+            "title": "Reverse words in a given string / Palindrome Check",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/reverse-words-in-a-string/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/reverse-words-in-a-given-string5459/1"
+          },
+          {
+            "id": "s5-sub1-p3",
+            "title": "Largest odd number in a string",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/largest-odd-number-in-string/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/largest-odd-number-in-string/1"
+          },
+          {
+            "id": "s5-sub1-p4",
+            "title": "Longest Common Prefix",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/longest-common-prefix/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-common-prefix-in-an-array5129/1"
+          },
+          {
+            "id": "s5-sub1-p5",
+            "title": "Isomorphic String",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/isomorphic-strings/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/isomorphic-strings-1587115620/1"
+          },
+          {
+            "id": "s5-sub1-p6",
+            "title": "check whether one string is a rotation of another",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/rotate-string/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/check-if-strings-are-rotations-of-each-other-or-not-1587115620/1"
+          },
+          {
+            "id": "s5-sub1-p7",
+            "title": "Check if two strings are anagram of each other",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/valid-anagram/",
+            "gfgLink": "https://www.geeksforgeeks.org/dsa/check-whether-two-strings-are-anagram-of-each-other/"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Medium String Problems",
+        "problems": [
+          {
+            "id": "s5-sub2-p1",
+            "title": "Sort Characters by frequency",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/sort-characters-by-frequency/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/sorting-elements-of-an-array-by-frequency-1587115621/1"
+          },
+          {
+            "id": "s5-sub2-p2",
+            "title": "Maximum Nesting Depth of Paranthesis",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-nesting-depth-of-the-parentheses/1"
+          },
+          {
+            "id": "s5-sub2-p3",
+            "title": "Roman Number to Integer and vice versa",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/roman-to-integer/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/roman-number-to-integer3201/1"
+          },
+          {
+            "id": "s5-sub2-p4",
+            "title": "Implement Atoi",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/string-to-integer-atoi/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implement-atoi/1"
+          },
+          {
+            "id": "s5-sub2-p5",
+            "title": "Count Number of Substrings",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/count-number-of-substrings4528/1"
+          },
+          {
+            "id": "s5-sub2-p6",
+            "title": "Longest Palindromic Substring[Do it without DP]",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/longest-palindromic-substring/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-palindrome-in-a-string3411/1"
+          },
+          {
+            "id": "s5-sub2-p7",
+            "title": "Sum of Beauty of all substring",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/sum-of-beauty-of-all-substrings-1662962118/1"
+          },
+          {
+            "id": "s5-sub2-p8",
+            "title": "Reverse Every Word in A String",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/reverse-words-in-a-string/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/reverse-words-in-a-given-string5459/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 6,
+    "stepTitle": "Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Learn 1D LinkedList",
+        "problems": [
+          {
+            "id": "s6-sub1-p1",
+            "title": "Introduction to LinkedList, learn about struct, and how is node represented",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1"
+          },
+          {
+            "id": "s6-sub1-p2",
+            "title": "Inserting a node in LinkedList",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/linked-list-insertion-1587115620/1"
+          },
+          {
+            "id": "s6-sub1-p3",
+            "title": "Deleting a node in LinkedList",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/delete-a-node-in-single-linked-list/1"
+          },
+          {
+            "id": "s6-sub1-p4",
+            "title": "Find the length of the linkedlist [learn traversal]",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1"
+          },
+          {
+            "id": "s6-sub1-p5",
+            "title": "Search an element in the LL",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/search-in-linked-list-1664434326/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Learn Doubly LinkedList",
+        "problems": [
+          {
+            "id": "s6-sub2-p1",
+            "title": "Introduction to DLL, learn about struct, and how is node represented",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/create-a-doubly-linked-list-from-a-given-array/1"
+          },
+          {
+            "id": "s6-sub2-p2",
+            "title": "Insert a node in DLL",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/insert-a-node-in-doubly-linked-list/1"
+          },
+          {
+            "id": "s6-sub2-p3",
+            "title": "Delete a node in DLL",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/delete-node-in-doubly-linked-list/1"
+          },
+          {
+            "id": "s6-sub2-p4",
+            "title": "Reverse a DLL",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "Medium Problems of LL",
+        "problems": [
+          {
+            "id": "s6-sub3-p1",
+            "title": "Middle of a LinkedList [TortoiseHare Method]",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/middle-of-the-linked-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1"
+          },
+          {
+            "id": "s6-sub3-p2",
+            "title": "Reverse a LinkedList [Iterative]",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/reverse-linked-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1"
+          },
+          {
+            "id": "s6-sub3-p3",
+            "title": "Reverse a LL [Recursive]",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/reverse-linked-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1"
+          },
+          {
+            "id": "s6-sub3-p4",
+            "title": "Detect a loop in LL",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/linked-list-cycle/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1"
+          },
+          {
+            "id": "s6-sub3-p5",
+            "title": "Find the starting point in LL",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/linked-list-cycle-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-in-linked-list--170645/1"
+          },
+          {
+            "id": "s6-sub3-p6",
+            "title": "Length of Loop in LL",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-length-of-loop/1"
+          },
+          {
+            "id": "s6-sub3-p7",
+            "title": "Check if LL is palindrome or not",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/palindrome-linked-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1"
+          },
+          {
+            "id": "s6-sub3-p8",
+            "title": "Segrregate odd and even nodes in LL",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/odd-even-linked-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1"
+          },
+          {
+            "id": "s6-sub3-p9",
+            "title": "Remove Nth node from the back of the LL",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1"
+          },
+          {
+            "id": "s6-sub3-p10",
+            "title": "Delete the middle node of LL",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1"
+          },
+          {
+            "id": "s6-sub3-p11",
+            "title": "Sort LL",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/sort-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/linked-list-that-is-sorted-alternatingly/1"
+          },
+          {
+            "id": "s6-sub3-p12",
+            "title": "Sort a LL of 0's 1's and 2's by changing links",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1"
+          },
+          {
+            "id": "s6-sub3-p13",
+            "title": "Find the intersection point of Y LL",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/intersection-of-two-linked-list/1"
+          },
+          {
+            "id": "s6-sub3-p14",
+            "title": "Add 1 to a number represented by LL",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1"
+          },
+          {
+            "id": "s6-sub3-p15",
+            "title": "Add 2 numbers in LL",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/add-two-numbers/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/add-two-numbers-represented-by-linked-lists/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 4,
+        "subStepTitle": "Medium Problems of DLL",
+        "problems": [
+          {
+            "id": "s6-sub4-p1",
+            "title": "Delete all occurrences of a key in DLL",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/delete-all-occurrences-of-a-given-key-in-a-doubly-linked-list/1"
+          },
+          {
+            "id": "s6-sub4-p2",
+            "title": "Find pairs with given sum in DLL",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-pairs-with-given-sum-in-doubly-linked-list/1"
+          },
+          {
+            "id": "s6-sub4-p3",
+            "title": "Remove duplicates from sorted DLL",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 5,
+        "subStepTitle": "Hard Problems of LL",
+        "problems": [
+          {
+            "id": "s6-sub5-p1",
+            "title": "Reverse LL in group of given size K",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/reverse-a-linked-list-in-groups-of-given-size/1"
+          },
+          {
+            "id": "s6-sub5-p2",
+            "title": "Rotate a LL",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/rotate-list/description/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/rotate-a-linked-list/1"
+          },
+          {
+            "id": "s6-sub5-p3",
+            "title": "Flattening of LL",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/flattening-a-linked-list/1"
+          },
+          {
+            "id": "s6-sub5-p4",
+            "title": "Clone a Linked List with random and next pointer",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/clone-a-linked-list-with-next-and-random-pointer/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 7,
+    "stepTitle": "Recursion [PatternWise]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Get a Strong Hold",
+        "problems": [
+          {
+            "id": "s7-sub1-p1",
+            "title": "Recursive Implementation of atoi()",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/string-to-integer-atoi/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implement-atoi/1"
+          },
+          {
+            "id": "s7-sub1-p2",
+            "title": "Pow(x, n)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/powx-n/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/power-of-numbers-1587115620/1"
+          },
+          {
+            "id": "s7-sub1-p3",
+            "title": "Count Good numbers",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/count-good-numbers/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/good-numbers4629/1"
+          },
+          {
+            "id": "s7-sub1-p4",
+            "title": "Sort a stack using recursion",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/sort-a-stack/1"
+          },
+          {
+            "id": "s7-sub1-p5",
+            "title": "Reverse a stack using recursion",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/reverse-a-stack/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Subsequences Pattern",
+        "problems": [
+          {
+            "id": "s7-sub2-p1",
+            "title": "Generate all binary strings",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/dsa/generate-binary-strings-without-consecutive-1s/"
+          },
+          {
+            "id": "s7-sub2-p2",
+            "title": "Generate Paranthesis",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/generate-parentheses/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/generate-all-possible-parentheses/1"
+          },
+          {
+            "id": "s7-sub2-p3",
+            "title": "Print all subsequences/Power Set",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/subsets/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/power-set4302/1"
+          },
+          {
+            "id": "s7-sub2-p4",
+            "title": "Learn All Patterns of Subsequences (Theory)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/better-string/1"
+          },
+          {
+            "id": "s7-sub2-p5",
+            "title": "Count all subsequences with sum K",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1"
+          },
+          {
+            "id": "s7-sub2-p6",
+            "title": "Check if there exists a subsequence with sum K",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": null
+          },
+          {
+            "id": "s7-sub2-p7",
+            "title": "Combination Sum",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/combination-sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/combination-sum-1587115620/1"
+          },
+          {
+            "id": "s7-sub2-p8",
+            "title": "Combination Sum-II",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/combination-sum-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/combination-sum-ii-1664263832/1"
+          },
+          {
+            "id": "s7-sub2-p9",
+            "title": "Subset Sum-I",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/subset-sums2234/1"
+          },
+          {
+            "id": "s7-sub2-p10",
+            "title": "Subset Sum-II",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/subsets-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/subset-sum-ii/1"
+          },
+          {
+            "id": "s7-sub2-p11",
+            "title": "Combination Sum - III",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/combination-sum-iii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/combination-sum-iii--111703/1"
+          },
+          {
+            "id": "s7-sub2-p12",
+            "title": "Letter Combinations of a Phone number",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/possible-words-from-phone-digits-1587115620/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "Trying out all Combos / Hard",
+        "problems": [
+          {
+            "id": "s7-sub3-p1",
+            "title": "Palindrome Partitioning",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/palindrome-partitioning/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/palindromic-patitioning4845/1"
+          },
+          {
+            "id": "s7-sub3-p2",
+            "title": "Word Search",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/word-search/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/word-search/1"
+          },
+          {
+            "id": "s7-sub3-p3",
+            "title": "N Queen",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/n-queens/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/n-queen-problem0315/1"
+          },
+          {
+            "id": "s7-sub3-p4",
+            "title": "Rat in a Maze",
+            "difficulty": "Hard",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/rat-in-a-maze-problem/1",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1"
+          },
+          {
+            "id": "s7-sub3-p5",
+            "title": "Word Break",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/word-break/",
+            "gfgLink": "https://www.geeksforgeeks.org/dsa/word-break-problem-dp-32-set-2/"
+          },
+          {
+            "id": "s7-sub3-p6",
+            "title": "M Coloring Problem",
+            "difficulty": "Hard",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1"
+          },
+          {
+            "id": "s7-sub3-p7",
+            "title": "Sudoko Solver",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/sudoku-solver/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/solve-the-sudoku-1587115621/1"
+          },
+          {
+            "id": "s7-sub3-p8",
+            "title": "Expression Add Operators",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/expression-add-operators/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/expression-add-operators/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 8,
+    "stepTitle": "Bit Manipulation [Concepts & Problems]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Learn Bit Manipulation",
+        "problems": [
+          {
+            "id": "s8-sub1-p1",
+            "title": "Introduction to Bit Manipulation [Theory]",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1"
+          },
+          {
+            "id": "s8-sub1-p2",
+            "title": "Check if the i-th bit is set or not",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1"
+          },
+          {
+            "id": "s8-sub1-p3",
+            "title": "Check if a number is odd or not",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/odd-or-even3618/1"
+          },
+          {
+            "id": "s8-sub1-p4",
+            "title": "Check if a number is power of 2 or not",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/power-of-two/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/power-of-2-1587115620/1"
+          },
+          {
+            "id": "s8-sub1-p5",
+            "title": "Count the number of set bits",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/count-total-set-bits-1587115620/1"
+          },
+          {
+            "id": "s8-sub1-p6",
+            "title": "Set/Unset the rightmost unset bit",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/set-the-rightmost-unset-bit4436/1"
+          },
+          {
+            "id": "s8-sub1-p7",
+            "title": "Swap two numbers",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/swap-two-numbers3844/1"
+          },
+          {
+            "id": "s8-sub1-p8",
+            "title": "Divide two integers without using multiplication, division and mod operator",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/divide-two-integers/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/division-without-using-multiplication-division-and-mod-operator/0"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Interview Problems",
+        "problems": [
+          {
+            "id": "s8-sub2-p1",
+            "title": "Count number of bits to be flipped to convert A to B",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/bit-difference-1587115620/1"
+          },
+          {
+            "id": "s8-sub2-p2",
+            "title": "Find the number that appears odd number of times",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/single-number/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/find-the-odd-occurence4820/1"
+          },
+          {
+            "id": "s8-sub2-p3",
+            "title": "Power Set",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/subsets/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/power-set4302/1"
+          },
+          {
+            "id": "s8-sub2-p4",
+            "title": "Find xor of numbers from L to R",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-xor-of-numbers-from-l-to-r/1"
+          },
+          {
+            "id": "s8-sub2-p5",
+            "title": "Find the two numbers appearing odd number of times",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/two-numbers-with-odd-occurrences5846/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "Advanced Maths",
+        "problems": [
+          {
+            "id": "s8-sub3-p1",
+            "title": "Print Prime Factors of a Number",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/prime-factors5052/1"
+          },
+          {
+            "id": "s8-sub3-p2",
+            "title": "All Divisors of a Number",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/all-divisors-of-a-number/1"
+          },
+          {
+            "id": "s8-sub3-p3",
+            "title": "Sieve of Eratosthenes",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/count-primes/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1"
+          },
+          {
+            "id": "s8-sub3-p4",
+            "title": "Find Prime Factorisation of a Number using Sieve",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/prime-factor-of-a-number/1"
+          },
+          {
+            "id": "s8-sub3-p5",
+            "title": "Power(n, x)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/powx-n/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/power-of-numbers-1587115620/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 9,
+    "stepTitle": "Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Learning",
+        "problems": [
+          {
+            "id": "s9-sub1-p1",
+            "title": "Implement Stack using Arrays",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implement-stack-using-array/1"
+          },
+          {
+            "id": "s9-sub1-p2",
+            "title": "Implement Queue using Arrays",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implement-queue-using-array/1"
+          },
+          {
+            "id": "s9-sub1-p3",
+            "title": "Implement Stack using Queue",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/implement-stack-using-queues/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/stack-using-queue/1"
+          },
+          {
+            "id": "s9-sub1-p4",
+            "title": "Implement Queue using Stack",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/implement-queue-using-stacks/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/queue-using-stack/1"
+          },
+          {
+            "id": "s9-sub1-p5",
+            "title": "Implement stack using Linkedlist",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implement-stack-using-linked-list/1"
+          },
+          {
+            "id": "s9-sub1-p6",
+            "title": "Implement queue using Linkedlist",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implement-queue-using-linked-list/1"
+          },
+          {
+            "id": "s9-sub1-p7",
+            "title": "Check for balanced paranthesis",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/valid-parentheses/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/parenthesis-checker2744/1"
+          },
+          {
+            "id": "s9-sub1-p8",
+            "title": "Implement Min Stack",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/min-stack/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/get-minimum-element-from-stack/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Prefix, Infix, PostFix Conversion Problems",
+        "problems": [
+          {
+            "id": "s9-sub2-p1",
+            "title": "Infix to Postfix Conversion using Stack",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1"
+          },
+          {
+            "id": "s9-sub2-p2",
+            "title": "Prefix to Infix Conversion",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1"
+          },
+          {
+            "id": "s9-sub2-p3",
+            "title": "Prefix to Postfix Conversion",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/prefix-to-postfix-conversion/1"
+          },
+          {
+            "id": "s9-sub2-p4",
+            "title": "Postfix to Prefix Conversion",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/postfix-to-prefix-conversion/1"
+          },
+          {
+            "id": "s9-sub2-p5",
+            "title": "Postfix to Infix",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/postfix-to-infix-conversion/1"
+          },
+          {
+            "id": "s9-sub2-p6",
+            "title": "Convert Infix To Prefix Notation",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/infix-to-prefix-notation/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "Monotonic Stack/Queue Problems [VVV. Imp]",
+        "problems": [
+          {
+            "id": "s9-sub3-p1",
+            "title": "Next Greater Element",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/next-greater-element-i/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1"
+          },
+          {
+            "id": "s9-sub3-p2",
+            "title": "Next Greater Element 2",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/next-greater-element-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/next-greater-element/1"
+          },
+          {
+            "id": "s9-sub3-p3",
+            "title": "Next Smaller Element",
+            "difficulty": "Easy",
+            "lcLink": "https://www.interviewbit.com/problems/nearest-smaller-element/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/immediate-smaller-element1142/1"
+          },
+          {
+            "id": "s9-sub3-p4",
+            "title": "Number of NGEs to the right",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/number-of-nges-to-the-right/1"
+          },
+          {
+            "id": "s9-sub3-p5",
+            "title": "Trapping Rainwater",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/trapping-rain-water/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/trapping-rain-water-1587115621/1"
+          },
+          {
+            "id": "s9-sub3-p6",
+            "title": "Sum of subarray minimum",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/sum-of-subarray-minimum/1"
+          },
+          {
+            "id": "s9-sub3-p7",
+            "title": "Asteroid Collision",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/asteroid-collision/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/opposite-sign-pair-reduction/1"
+          },
+          {
+            "id": "s9-sub3-p8",
+            "title": "Sum of subarray ranges",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges/1"
+          },
+          {
+            "id": "s9-sub3-p9",
+            "title": "Remove k Digits",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/remove-k-digits/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/remove-k-digits/1"
+          },
+          {
+            "id": "s9-sub3-p10",
+            "title": "Largest rectangle in a histogram",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram-1587115620/1"
+          },
+          {
+            "id": "s9-sub3-p11",
+            "title": "Maximal Rectangles",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/maximal-rectangle/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/max-rectangle/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 4,
+        "subStepTitle": "Implementation Problems",
+        "problems": [
+          {
+            "id": "s9-sub4-p1",
+            "title": "Sliding Window maximum",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/sliding-window-maximum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1"
+          },
+          {
+            "id": "s9-sub4-p2",
+            "title": "Stock span problem",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/online-stock-span/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1"
+          },
+          {
+            "id": "s9-sub4-p3",
+            "title": "The Celebrity Problem",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/accounts/login/?next=/problems/find-the-celebrity/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/the-celebrity-problem/1"
+          },
+          {
+            "id": "s9-sub4-p4",
+            "title": "LRU cache (IMPORTANT)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/lru-cache/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/lru-cache/1"
+          },
+          {
+            "id": "s9-sub4-p5",
+            "title": "LFU cache",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/lfu-cache/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/lfu-cache-1665050355/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 10,
+    "stepTitle": "Sliding Window & Two Pointer Combined Problems",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Medium Problems",
+        "problems": [
+          {
+            "id": "s10-sub1-p1",
+            "title": "Longest Substring Without Repeating Characters",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-distinct-characters-in-string5848/1"
+          },
+          {
+            "id": "s10-sub1-p2",
+            "title": "Max Consecutive Ones III",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximize-number-of-1s0905/1"
+          },
+          {
+            "id": "s10-sub1-p3",
+            "title": "Fruit Into Baskets",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-subarray-with-atmost-two-distinct-integers/1"
+          },
+          {
+            "id": "s10-sub1-p4",
+            "title": "longest repeating character replacement",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-repeating-character-replacement/1"
+          },
+          {
+            "id": "s10-sub1-p5",
+            "title": "Binary subarray with sum",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/binary-subarray-with-sum/1"
+          },
+          {
+            "id": "s10-sub1-p6",
+            "title": "Count number of nice subarrays",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/count-subarray-with-k-odds/1"
+          },
+          {
+            "id": "s10-sub1-p7",
+            "title": "Number of substring containing all three characters",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/count-substring/1"
+          },
+          {
+            "id": "s10-sub1-p8",
+            "title": "Maximum point you can obtain from cards",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-point-you-can-obtain-from-cards/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Hard Problems",
+        "problems": [
+          {
+            "id": "s10-sub2-p1",
+            "title": "Longest Substring with At Most K Distinct Characters",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-k-unique-characters-substring0853/1"
+          },
+          {
+            "id": "s10-sub2-p2",
+            "title": "Subarray with k different integers",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/subarrays-with-k-different-integers/1"
+          },
+          {
+            "id": "s10-sub2-p3",
+            "title": "Minimum Window Substring",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/minimum-window-substring/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/smallest-window-in-a-string-containing-all-the-characters-of-another-string-1587115621/1"
+          },
+          {
+            "id": "s10-sub2-p4",
+            "title": "Minimum Window Subsequence",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/minimum-window-subsequence/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-window-subsequence/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 11,
+    "stepTitle": "Heaps [Learning, Medium, Hard Problems]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Learning",
+        "problems": [
+          {
+            "id": "s11-sub1-p1",
+            "title": "Introduction to Priority Queues using Binary Heaps",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implementation-of-priority-queue-using-binary-heap/1"
+          },
+          {
+            "id": "s11-sub1-p2",
+            "title": "Min Heap and Max Heap Implementation",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/operations-on-binary-min-heap/1"
+          },
+          {
+            "id": "s11-sub1-p3",
+            "title": "Check if an array represents a min-heap or not",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/does-array-represent-heap4345/1"
+          },
+          {
+            "id": "s11-sub1-p4",
+            "title": "Convert min Heap to max Heap",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/dsa/convert-min-heap-to-max-heap/"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Medium Problems",
+        "problems": [
+          {
+            "id": "s11-sub2-p1",
+            "title": "Kth largest element in an array [use priority queue]",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/k-largest-elements4206/1"
+          },
+          {
+            "id": "s11-sub2-p2",
+            "title": "Kth smallest element in an array [use priority queue]",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/kth-smallest-element5635/1"
+          },
+          {
+            "id": "s11-sub2-p3",
+            "title": "Sort K sorted array",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/merge-k-sorted-arrays/1"
+          },
+          {
+            "id": "s11-sub2-p4",
+            "title": "Merge M sorted Lists",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/merge-k-sorted-lists/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1"
+          },
+          {
+            "id": "s11-sub2-p5",
+            "title": "Replace each array element by its corresponding rank",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/convert-an-array-to-reduced-form1101/1"
+          },
+          {
+            "id": "s11-sub2-p6",
+            "title": "Task Scheduler",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/task-scheduler/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/task-scheduler/1"
+          },
+          {
+            "id": "s11-sub2-p7",
+            "title": "Hands of Straights",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/hand-of-straights/",
+            "gfgLink": null
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "Hard Problems",
+        "problems": [
+          {
+            "id": "s11-sub3-p1",
+            "title": "Design twitter",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/design-twitter/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/design-twitter/1"
+          },
+          {
+            "id": "s11-sub3-p2",
+            "title": "Connect `n` ropes with minimal cost",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1"
+          },
+          {
+            "id": "s11-sub3-p3",
+            "title": "Kth largest element in a stream of running integers",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/kth-largest-element-in-a-stream2220/1"
+          },
+          {
+            "id": "s11-sub3-p4",
+            "title": "Maximum Sum Combination",
+            "difficulty": "Medium",
+            "lcLink": "https://www.interviewbit.com/problems/maximum-sum-combinations/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-sum-combination/1"
+          },
+          {
+            "id": "s11-sub3-p5",
+            "title": "Find Median from Data Stream",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/find-median-from-data-stream/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-median-in-a-stream-1587115620/1"
+          },
+          {
+            "id": "s11-sub3-p6",
+            "title": "K most frequent elements",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/top-k-frequent-elements/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/top-k-frequent-elements-in-array/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 12,
+    "stepTitle": "Greedy Algorithms [Easy, Medium/Hard]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Easy Problems",
+        "problems": [
+          {
+            "id": "s12-sub1-p1",
+            "title": "Assign Cookies",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/assign-cookies/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/assign-cookies/1"
+          },
+          {
+            "id": "s12-sub1-p2",
+            "title": "Fractional Knapsack Problem",
+            "difficulty": "Medium",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1"
+          },
+          {
+            "id": "s12-sub1-p3",
+            "title": "Greedy algorithm to find minimum number of coins",
+            "difficulty": "Medium",
+            "lcLink": "https://www.geeksforgeeks.org/find-minimum-number-of-coins-that-make-a-change/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/-minimum-number-of-coins4426/1"
+          },
+          {
+            "id": "s12-sub1-p4",
+            "title": "Lemonade Change",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/lemonade-change/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/bus-ticket-change/1"
+          },
+          {
+            "id": "s12-sub1-p5",
+            "title": "Valid Paranthesis Checker",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/valid-parenthesis-string/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/parenthesis-checker2744/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Medium/Hard",
+        "problems": [
+          {
+            "id": "s12-sub2-p1",
+            "title": "N meetings in one room",
+            "difficulty": "Medium",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/n-meetings-in-one-room-1587115620/1",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/activity-selection-1587115620/1"
+          },
+          {
+            "id": "s12-sub2-p2",
+            "title": "Jump Game",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/jump-game/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/jump-game/1"
+          },
+          {
+            "id": "s12-sub2-p3",
+            "title": "Jump Game 2",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/jump-game-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-number-of-jumps-1587115620/1"
+          },
+          {
+            "id": "s12-sub2-p4",
+            "title": "Minimum number of platforms required for a railway",
+            "difficulty": "Medium",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/minimum-platforms-1587115620/1",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1"
+          },
+          {
+            "id": "s12-sub2-p5",
+            "title": "Job sequencing Problem",
+            "difficulty": "Medium",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1"
+          },
+          {
+            "id": "s12-sub2-p6",
+            "title": "Candy",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/candy/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/candy/1"
+          },
+          {
+            "id": "s12-sub2-p7",
+            "title": "Program for Shortest Job First (or SJF) CPU Scheduling",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/shortest-job-first/1"
+          },
+          {
+            "id": "s12-sub2-p8",
+            "title": "Program for Least Recently Used (LRU) Page Replacement Algorithm",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/page-faults-in-lru5603/1"
+          },
+          {
+            "id": "s12-sub2-p9",
+            "title": "Insert Interval",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/insert-interval/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/insert-interval-1666733333/1"
+          },
+          {
+            "id": "s12-sub2-p10",
+            "title": "Merge Intervals",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/merge-intervals/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/overlapping-intervals--170633/1"
+          },
+          {
+            "id": "s12-sub2-p11",
+            "title": "Non-overlapping Intervals",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/non-overlapping-intervals/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/non-overlapping-intervals/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 13,
+    "stepTitle": "Binary Trees [Traversals, Medium and Hard Problems]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Traversals",
+        "problems": [
+          {
+            "id": "s13-sub1-p1",
+            "title": "Introduction to Trees",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/introduction-to-trees/1"
+          },
+          {
+            "id": "s13-sub1-p2",
+            "title": "Binary Tree Representation in C++",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/binary-tree-representation/1"
+          },
+          {
+            "id": "s13-sub1-p3",
+            "title": "Binary Tree Representation in Java",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/binary-tree-representation/1"
+          },
+          {
+            "id": "s13-sub1-p4",
+            "title": "Binary Tree Traversals in Binary Tree",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": null
+          },
+          {
+            "id": "s13-sub1-p5",
+            "title": "Preorder Traversal of Binary Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/preorder-traversal/1"
+          },
+          {
+            "id": "s13-sub1-p6",
+            "title": "Inorder Traversal of Binary Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/inorder-traversal/1"
+          },
+          {
+            "id": "s13-sub1-p7",
+            "title": "Post-order Traversal of Binary Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/postorder-traversal/1"
+          },
+          {
+            "id": "s13-sub1-p8",
+            "title": "Level order Traversal / Level order traversal in spiral form",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/zigzag-tree-traversal/1"
+          },
+          {
+            "id": "s13-sub1-p9",
+            "title": "Iterative Preorder Traversal of Binary Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/preorder-traversal/1"
+          },
+          {
+            "id": "s13-sub1-p10",
+            "title": "Iterative Inorder Traversal of Binary Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/inorder-traversal/1"
+          },
+          {
+            "id": "s13-sub1-p11",
+            "title": "Post-order Traversal of Binary Tree using 2 stack",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/postorder-traversal/1"
+          },
+          {
+            "id": "s13-sub1-p12",
+            "title": "Post-order Traversal of Binary Tree using 1 stack",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/postorder-traversal/1"
+          },
+          {
+            "id": "s13-sub1-p13",
+            "title": "Preorder, Inorder, and Postorder Traversal in one Traversal",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/postorder-traversal-iterative/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Medium Problems",
+        "problems": [
+          {
+            "id": "s13-sub2-p1",
+            "title": "Height of a Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/height-of-binary-tree/1"
+          },
+          {
+            "id": "s13-sub2-p2",
+            "title": "Check if the Binary tree is height-balanced or not",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/balanced-binary-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/check-for-balanced-tree/1"
+          },
+          {
+            "id": "s13-sub2-p3",
+            "title": "Diameter of Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/diameter-of-binary-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1"
+          },
+          {
+            "id": "s13-sub2-p4",
+            "title": "Maximum path sum",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-path-sum-from-any-node/1"
+          },
+          {
+            "id": "s13-sub2-p5",
+            "title": "Check if two trees are identical or not",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/same-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/determine-if-two-trees-are-identical/1"
+          },
+          {
+            "id": "s13-sub2-p6",
+            "title": "Zig Zag Traversal of Binary Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/zigzag-tree-traversal/1"
+          },
+          {
+            "id": "s13-sub2-p7",
+            "title": "Boundary Traversal of Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/boundary-of-binary-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1"
+          },
+          {
+            "id": "s13-sub2-p8",
+            "title": "Vertical Order Traversal of Binary Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/print-a-binary-tree-in-vertical-order/1"
+          },
+          {
+            "id": "s13-sub2-p9",
+            "title": "Top View of Binary Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/top-view-of-binary-tree/1",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1"
+          },
+          {
+            "id": "s13-sub2-p10",
+            "title": "Bottom View of Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1"
+          },
+          {
+            "id": "s13-sub2-p11",
+            "title": "Right/Left View of Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/binary-tree-right-side-view/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1"
+          },
+          {
+            "id": "s13-sub2-p12",
+            "title": "Symmetric Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/symmetric-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/symmetric-tree/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "Hard Problems",
+        "problems": [
+          {
+            "id": "s13-sub3-p1",
+            "title": "Root to Node Path in Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1"
+          },
+          {
+            "id": "s13-sub3-p2",
+            "title": "LCA in Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1"
+          },
+          {
+            "id": "s13-sub3-p3",
+            "title": "Maximum width of a Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-width-of-tree/1"
+          },
+          {
+            "id": "s13-sub3-p4",
+            "title": "Check for Children Sum Property",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/children-sum-parent/1"
+          },
+          {
+            "id": "s13-sub3-p5",
+            "title": "Print all the Nodes at a distance of K in a Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/nodes-at-given-distance-in-binary-tree/1"
+          },
+          {
+            "id": "s13-sub3-p6",
+            "title": "Minimum time taken to BURN the Binary Tree from a Node",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/burning-tree/1"
+          },
+          {
+            "id": "s13-sub3-p7",
+            "title": "Count total Nodes in a COMPLETE Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/count-complete-tree-nodes/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/count-number-of-nodes-in-a-binary-tree/1"
+          },
+          {
+            "id": "s13-sub3-p8",
+            "title": "Requirements needed to construct a Unique Binary Tree | Theory",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/construct-tree-1/1"
+          },
+          {
+            "id": "s13-sub3-p9",
+            "title": "Construct Binary Tree from inorder and preorder",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/construct-tree-1/1"
+          },
+          {
+            "id": "s13-sub3-p10",
+            "title": "Construct the Binary Tree from Postorder and Inorder Traversal",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/tree-from-postorder-and-inorder/1"
+          },
+          {
+            "id": "s13-sub3-p11",
+            "title": "Serialize and deserialize Binary Tree",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/serialize-and-deserialize-a-binary-tree/1"
+          },
+          {
+            "id": "s13-sub3-p12",
+            "title": "Morris Preorder Traversal of a Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/preorder-traversal/1"
+          },
+          {
+            "id": "s13-sub3-p13",
+            "title": "Morris Inorder Traversal of a Binary Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/inorder-traversal/1"
+          },
+          {
+            "id": "s13-sub3-p14",
+            "title": "Flatten Binary Tree to LinkedList",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/flatten-binary-tree-to-linked-list/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 14,
+    "stepTitle": "Binary Search Trees [Concept and Problems]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Concepts",
+        "problems": [
+          {
+            "id": "s14-sub1-p1",
+            "title": "Introduction to Binary Search Tree",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/inorder-traversal-and-bst5855/1"
+          },
+          {
+            "id": "s14-sub1-p2",
+            "title": "Search in a Binary Search Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/search-a-node-in-bst/1"
+          },
+          {
+            "id": "s14-sub1-p3",
+            "title": "Find Min/Max in BST",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/minimum-element-in-bst/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Practice Problems",
+        "problems": [
+          {
+            "id": "s14-sub2-p1",
+            "title": "Ceil in a Binary Search Tree",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/implementing-ceil-in-bst/1"
+          },
+          {
+            "id": "s14-sub2-p2",
+            "title": "Floor in a Binary Search Tree",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/closest-neighbor-in-bst/1"
+          },
+          {
+            "id": "s14-sub2-p3",
+            "title": "Insert a given Node in Binary Search Tree",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/insert-a-node-in-a-bst/1"
+          },
+          {
+            "id": "s14-sub2-p4",
+            "title": "Delete a Node in Binary Search Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/delete-node-in-a-bst/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/delete-a-node-from-bst/1"
+          },
+          {
+            "id": "s14-sub2-p5",
+            "title": "Find K-th smallest/largest element in BST",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/find-k-th-smallest-element-in-bst/1"
+          },
+          {
+            "id": "s14-sub2-p6",
+            "title": "Check if a tree is a BST or BT",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/validate-binary-search-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/check-for-bst/1"
+          },
+          {
+            "id": "s14-sub2-p7",
+            "title": "LCA in Binary Search Tree",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-bst/1"
+          },
+          {
+            "id": "s14-sub2-p8",
+            "title": "Construct a BST from a preorder traversal",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/preorder-to-postorder4423/1"
+          },
+          {
+            "id": "s14-sub2-p9",
+            "title": "Inorder Successor/Predecessor in BST",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/inorder-successor-in-bst/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/predecessor-and-successor/1"
+          },
+          {
+            "id": "s14-sub2-p10",
+            "title": "Merge 2 BST's",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/binary-search-tree-iterator/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/merge-two-bst-s/1"
+          },
+          {
+            "id": "s14-sub2-p11",
+            "title": "Two Sum In BST | Check if there exists a pair with Sum K",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/find-a-pair-with-given-target-in-bst/1"
+          },
+          {
+            "id": "s14-sub2-p12",
+            "title": "Recover BST | Correct BST with two nodes swapped",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/recover-binary-search-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/fixed-two-nodes-of-a-bst/1"
+          },
+          {
+            "id": "s14-sub2-p13",
+            "title": "Largest BST in Binary Tree",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/largest-bst/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 15,
+    "stepTitle": "Graphs [Concepts & Problems]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Learning",
+        "problems": [
+          {
+            "id": "s15-sub1-p1",
+            "title": "Graph and Types",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/graph-and-vertices/1"
+          },
+          {
+            "id": "s15-sub1-p2",
+            "title": "Graph Representation | C++",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/print-adjacency-list-1587115620/1"
+          },
+          {
+            "id": "s15-sub1-p3",
+            "title": "Graph Representation | Java",
+            "difficulty": "Easy",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/print-adjacency-list-1587115620/1"
+          },
+          {
+            "id": "s15-sub1-p4",
+            "title": "Connected Components | Logic Explanation",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/number-of-provinces/1"
+          },
+          {
+            "id": "s15-sub1-p5",
+            "title": "BFS",
+            "difficulty": "Medium",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/bfs-traversal-of-graph/1",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/bfs-traversal-of-graph/1"
+          },
+          {
+            "id": "s15-sub1-p6",
+            "title": "DFS",
+            "difficulty": "Hard",
+            "lcLink": "https://practice.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Problems on BFS/DFS",
+        "problems": [
+          {
+            "id": "s15-sub2-p1",
+            "title": "Number of provinces (leetcode)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/number-of-provinces/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/number-of-provinces/1"
+          },
+          {
+            "id": "s15-sub2-p2",
+            "title": "Connected Components Problem in Matrix",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/number-of-provinces/1"
+          },
+          {
+            "id": "s15-sub2-p3",
+            "title": "Rotten Oranges",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/rotting-oranges/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/rotten-oranges2536/1"
+          },
+          {
+            "id": "s15-sub2-p4",
+            "title": "Flood fill",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/flood-fill/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/flood-fill-algorithm1856/1"
+          },
+          {
+            "id": "s15-sub2-p5",
+            "title": "Cycle Detection in unirected Graph (bfs)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1"
+          },
+          {
+            "id": "s15-sub2-p6",
+            "title": "Cycle Detection in undirected Graph (dfs)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1"
+          },
+          {
+            "id": "s15-sub2-p7",
+            "title": "0/1 Matrix (Bfs Problem)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/01-matrix/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1-1587115620/1"
+          },
+          {
+            "id": "s15-sub2-p8",
+            "title": "Surrounded Regions (dfs)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/surrounded-regions/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/replace-os-with-xs0052/1"
+          },
+          {
+            "id": "s15-sub2-p9",
+            "title": "Number of Enclaves [flood fill implementation - multisource]",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/number-of-enclaves/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/number-of-enclaves/1"
+          },
+          {
+            "id": "s15-sub2-p10",
+            "title": "Word ladder - 1",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/word-ladder/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/word-ladder/1"
+          },
+          {
+            "id": "s15-sub2-p11",
+            "title": "Word ladder - 2",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/word-ladder-ii/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/word-ladder-ii/1"
+          },
+          {
+            "id": "s15-sub2-p12",
+            "title": "Number of Distinct Islands [dfs multisource]",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/number-of-distinct-islands-ii/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/number-of-distinct-islands/1"
+          },
+          {
+            "id": "s15-sub2-p13",
+            "title": "Bipartite Graph (DFS)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/is-graph-bipartite/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/bipartite-graph/1"
+          },
+          {
+            "id": "s15-sub2-p14",
+            "title": "Cycle Detection in Directed Graph (DFS)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/course-schedule-ii/discuss/293048/detecting-cycle-in-directed-graph-problem",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "Topo Sort and Problems",
+        "problems": [
+          {
+            "id": "s15-sub3-p1",
+            "title": "Topo Sort",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/topological-sort/1"
+          },
+          {
+            "id": "s15-sub3-p2",
+            "title": "Kahn's Algorithm",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/topological-sort/1"
+          },
+          {
+            "id": "s15-sub3-p3",
+            "title": "Cycle Detection in Directed Graph (BFS)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1"
+          },
+          {
+            "id": "s15-sub3-p4",
+            "title": "Course Schedule - I",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/course-schedule/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/course-schedule/1"
+          },
+          {
+            "id": "s15-sub3-p5",
+            "title": "Course Schedule - II",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/course-schedule-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/course-schedule/1"
+          },
+          {
+            "id": "s15-sub3-p6",
+            "title": "Find eventual safe states",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/find-eventual-safe-states/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/eventual-safe-states/1"
+          },
+          {
+            "id": "s15-sub3-p7",
+            "title": "Alien dictionary",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/alien-dictionary/solution/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/alien-dictionary/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 4,
+        "subStepTitle": "Shortest Path Algorithms and Problems",
+        "problems": [
+          {
+            "id": "s15-sub4-p1",
+            "title": "Shortest Path in UG with unit weights",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph-having-unit-distance/1"
+          },
+          {
+            "id": "s15-sub4-p2",
+            "title": "Shortest Path in DAG",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/shortest-path-in-directed-acyclic-graph/1"
+          },
+          {
+            "id": "s15-sub4-p3",
+            "title": "Djisktra's Algorithm",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1"
+          },
+          {
+            "id": "s15-sub4-p4",
+            "title": "Why priority Queue is used in Djisktra's Algorithm",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1"
+          },
+          {
+            "id": "s15-sub4-p5",
+            "title": "Shortest path in a binary maze",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/shortest-path-in-a-binary-maze-1655453161/1"
+          },
+          {
+            "id": "s15-sub4-p6",
+            "title": "Path with minimum effort",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/path-with-minimum-effort/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/path-with-minimum-effort/1"
+          },
+          {
+            "id": "s15-sub4-p7",
+            "title": "Cheapest flights within k stops",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1"
+          },
+          {
+            "id": "s15-sub4-p8",
+            "title": "Network Delay time",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/network-delay-time/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1"
+          },
+          {
+            "id": "s15-sub4-p9",
+            "title": "Number of ways to arrive at destination",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/number-of-ways-to-arrive-at-destination/1"
+          },
+          {
+            "id": "s15-sub4-p10",
+            "title": "Minimum steps to reach end from start by performing multiplication and mod operations with array elements",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-multiplications-to-reach-end/1"
+          },
+          {
+            "id": "s15-sub4-p11",
+            "title": "Bellman Ford Algorithm",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1"
+          },
+          {
+            "id": "s15-sub4-p12",
+            "title": "Floyd Warshal Algorithm",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1"
+          },
+          {
+            "id": "s15-sub4-p13",
+            "title": "Find the city with the smallest number of neighbors in a threshold distance",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/0/"
+          }
+        ]
+      },
+      {
+        "subStepNo": 5,
+        "subStepTitle": "MinimumSpanningTree/Disjoint Set and Problems",
+        "problems": [
+          {
+            "id": "s15-sub5-p1",
+            "title": "Minimum Spanning Tree",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/minimum-spanning-tree/1"
+          },
+          {
+            "id": "s15-sub5-p2",
+            "title": "Prim's Algorithm",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/minimum-spanning-tree/1"
+          },
+          {
+            "id": "s15-sub5-p3",
+            "title": "Disjoint Set [Union by Rank]",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/disjoint-set-union-find/1"
+          },
+          {
+            "id": "s15-sub5-p4",
+            "title": "Disjoint Set [Union by Size]",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/disjoint-set-union-find/1"
+          },
+          {
+            "id": "s15-sub5-p5",
+            "title": "Kruskal's Algorithm",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/minimum-spanning-tree/1"
+          },
+          {
+            "id": "s15-sub5-p6",
+            "title": "Number of operations to make network connected",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/connecting-the-graph/1"
+          },
+          {
+            "id": "s15-sub5-p7",
+            "title": "Most stones removed with same rows or columns",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-stone-removal-1662179442/1"
+          },
+          {
+            "id": "s15-sub5-p8",
+            "title": "Accounts merge",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/accounts-merge/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/merging-details/1"
+          },
+          {
+            "id": "s15-sub5-p9",
+            "title": "Number of island II",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/number-of-islands-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1"
+          },
+          {
+            "id": "s15-sub5-p10",
+            "title": "Making a Large Island",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/making-a-large-island/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-connected-group/1"
+          },
+          {
+            "id": "s15-sub5-p11",
+            "title": "Swim in rising water",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/swim-in-rising-water/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-travel-time/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 6,
+        "subStepTitle": "Other Algorithms",
+        "problems": [
+          {
+            "id": "s15-sub6-p1",
+            "title": "Bridges in Graph",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/critical-connections-in-a-network/discuss/382385/find-bridges-in-a-graph",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/bridge-edge-in-graph/1"
+          },
+          {
+            "id": "s15-sub6-p2",
+            "title": "Articulation Point",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/articulation-point2616/1"
+          },
+          {
+            "id": "s15-sub6-p3",
+            "title": "Kosaraju's Algorithm",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 16,
+    "stepTitle": "Dynamic Programming [Patterns and Problems]",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Introduction to DP",
+        "problems": [
+          {
+            "id": "s16-sub1-p1",
+            "title": "Dynamic Programming Introduction",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/fibonacci-series-up-to-nth-term/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "1D DP",
+        "problems": [
+          {
+            "id": "s16-sub2-p1",
+            "title": "Climbing Stars",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/climbing-stairs/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/count-ways-to-reach-the-nth-stair-1587115620/1"
+          },
+          {
+            "id": "s16-sub2-p2",
+            "title": "Frog Jump(DP-3)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/geek-jump/1"
+          },
+          {
+            "id": "s16-sub2-p3",
+            "title": "Frog Jump with k distances(DP-4)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimal-cost/1"
+          },
+          {
+            "id": "s16-sub2-p4",
+            "title": "Maximum sum of non-adjacent elements (DP 5)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/house-robber/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/stickler-theif-1587115621/1"
+          },
+          {
+            "id": "s16-sub2-p5",
+            "title": "House Robber (DP 6)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/house-robber-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/stickler-theif-1587115621/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 3,
+        "subStepTitle": "2D/3D DP and DP on Grids",
+        "problems": [
+          {
+            "id": "s16-sub3-p1",
+            "title": "Ninja's Training (DP 7)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/geeks-training/1"
+          },
+          {
+            "id": "s16-sub3-p2",
+            "title": "Grid Unique Paths : DP on Grids (DP8)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/unique-paths/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/number-of-unique-paths/0"
+          },
+          {
+            "id": "s16-sub3-p3",
+            "title": "Grid Unique Paths 2 (DP 9)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/unique-paths-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/unique-paths-in-a-grid--170647/1"
+          },
+          {
+            "id": "s16-sub3-p4",
+            "title": "Minimum path sum in Grid (DP 10)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/minimum-path-sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-cost-path3833/1"
+          },
+          {
+            "id": "s16-sub3-p5",
+            "title": "Minimum path sum in Triangular Grid (DP 11)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/triangle/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/triangle-path-sum/1"
+          },
+          {
+            "id": "s16-sub3-p6",
+            "title": "Minimum/Maximum Falling Path Sum (DP-12)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/minimum-falling-path-sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/path-in-matrix3805/1"
+          },
+          {
+            "id": "s16-sub3-p7",
+            "title": "3-d DP : Ninja and his friends (DP-13)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/chocolates-pickup/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 4,
+        "subStepTitle": "DP on Subsequences",
+        "problems": [
+          {
+            "id": "s16-sub4-p1",
+            "title": "Subset sum equal to target (DP- 14)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1"
+          },
+          {
+            "id": "s16-sub4-p2",
+            "title": "Partition Equal Subset Sum (DP- 15)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/partition-equal-subset-sum/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/subset-sum-problem2014/1"
+          },
+          {
+            "id": "s16-sub4-p3",
+            "title": "Partition Set Into 2 Subsets With Min Absolute Sum Diff (DP- 16)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/minimum-sum-partition3317/1"
+          },
+          {
+            "id": "s16-sub4-p4",
+            "title": "Count Subsets with Sum K (DP - 17)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1"
+          },
+          {
+            "id": "s16-sub4-p5",
+            "title": "Count Partitions with Given Difference (DP - 18)",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/partitions-with-given-difference/1"
+          },
+          {
+            "id": "s16-sub4-p6",
+            "title": "Assign Cookies",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/assign-cookies/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1"
+          },
+          {
+            "id": "s16-sub4-p7",
+            "title": "Minimum Coins (DP - 20)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/coin-change/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/-minimum-number-of-coins4426/1"
+          },
+          {
+            "id": "s16-sub4-p8",
+            "title": "Target Sum (DP - 21)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/target-sum/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/target-sum-1626326450/1"
+          },
+          {
+            "id": "s16-sub4-p9",
+            "title": "Coin Change 2 (DP - 22)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/coin-change-2/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/coin-change2448/1"
+          },
+          {
+            "id": "s16-sub4-p10",
+            "title": "Unbounded Knapsack (DP - 23)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1"
+          },
+          {
+            "id": "s16-sub4-p11",
+            "title": "Rod Cutting Problem | (DP - 24)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/rod-cutting0840/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 5,
+        "subStepTitle": "DP on Strings",
+        "problems": [
+          {
+            "id": "s16-sub5-p1",
+            "title": "Longest Common Subsequence | (DP - 25)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/longest-common-subsequence/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-common-subsequence-1587115620/1"
+          },
+          {
+            "id": "s16-sub5-p2",
+            "title": "Print Longest Common Subsequence | (DP - 26)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/print-all-lcs-sequences3413/1"
+          },
+          {
+            "id": "s16-sub5-p3",
+            "title": "Longest Common Substring | (DP - 27)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-common-substring1452/1"
+          },
+          {
+            "id": "s16-sub5-p4",
+            "title": "Longest Palindromic Subsequence | (DP-28)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-palindromic-subsequence-1612327878/1"
+          },
+          {
+            "id": "s16-sub5-p5",
+            "title": "Minimum insertions to make string palindrome | DP-29",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/form-a-palindrome1455/1"
+          },
+          {
+            "id": "s16-sub5-p6",
+            "title": "Minimum Insertions/Deletions to Convert String | (DP- 30)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/delete-operation-for-two-strings/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/minimum-number-of-deletions-and-insertions0209/1"
+          },
+          {
+            "id": "s16-sub5-p7",
+            "title": "Shortest Common Supersequence | (DP - 31)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/shortest-common-supersequence/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/shortest-common-supersequence0322/1"
+          },
+          {
+            "id": "s16-sub5-p8",
+            "title": "Distinct Subsequences| (DP-32)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/distinct-subsequences/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/number-of-distinct-subsequences0909/1"
+          },
+          {
+            "id": "s16-sub5-p9",
+            "title": "Edit Distance | (DP-33)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/edit-distance/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/edit-distance3702/1"
+          },
+          {
+            "id": "s16-sub5-p10",
+            "title": "Wildcard Matching | (DP-34)",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/wildcard-matching/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/wildcard-pattern-matching/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 6,
+        "subStepTitle": "DP on Stocks",
+        "problems": [
+          {
+            "id": "s16-sub6-p1",
+            "title": "Best Time to Buy and Sell Stock |(DP-35)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/buy-stock-2/1"
+          },
+          {
+            "id": "s16-sub6-p2",
+            "title": "Buy and Sell Stock - II|(DP-36)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/stock-buy-and-sell2615/1"
+          },
+          {
+            "id": "s16-sub6-p3",
+            "title": "Buy and Sell Stocks III|(DP-37)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/description/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/buy-and-sell-a-share-at-most-twice/1"
+          },
+          {
+            "id": "s16-sub6-p4",
+            "title": "Buy and Stock Sell IV |(DP-38)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/maximum-profit4657/1"
+          },
+          {
+            "id": "s16-sub6-p5",
+            "title": "Buy and Sell Stocks With Cooldown|(DP-39)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/buy-stock-with-cooldown/1"
+          },
+          {
+            "id": "s16-sub6-p6",
+            "title": "Buy and Sell Stocks With Transaction Fee|(DP-40)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/buy-stock-with-transaction-fee/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 7,
+        "subStepTitle": "DP on LIS",
+        "problems": [
+          {
+            "id": "s16-sub7-p1",
+            "title": "Longest Increasing Subsequence |(DP-41)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/longest-increasing-subsequence/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-increasing-subsequence-1587115620/1"
+          },
+          {
+            "id": "s16-sub7-p2",
+            "title": "Printing Longest Increasing Subsequence|(DP-42)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/printing-longest-increasing-subsequence/1"
+          },
+          {
+            "id": "s16-sub7-p3",
+            "title": "Longest Increasing Subsequence |(DP-43)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-increasing-subsequence-1587115620/1"
+          },
+          {
+            "id": "s16-sub7-p4",
+            "title": "Largest Divisible Subset|(DP-44)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/largest-divisible-subset/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/largest-divisible-subset--170643/1"
+          },
+          {
+            "id": "s16-sub7-p5",
+            "title": "Longest String Chain|(DP-45)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/longest-string-chain/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-string-chain/1"
+          },
+          {
+            "id": "s16-sub7-p6",
+            "title": "Longest Bitonic Subsequence |(DP-46)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-bitonic-subsequence0824/1"
+          },
+          {
+            "id": "s16-sub7-p7",
+            "title": "Number of Longest Increasing Subsequences|(DP-47)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/number-of-longest-increasing-subsequence/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 8,
+        "subStepTitle": "MCM DP | Partition DP",
+        "problems": [
+          {
+            "id": "s16-sub8-p1",
+            "title": "Matrix Chain Multiplication|(DP-48)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1"
+          },
+          {
+            "id": "s16-sub8-p2",
+            "title": "Matrix Chain Multiplication | Bottom-Up|(DP-49)",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1"
+          },
+          {
+            "id": "s16-sub8-p3",
+            "title": "Minimum Cost to Cut the Stick|(DP-50)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/rod-cutting0840/1"
+          },
+          {
+            "id": "s16-sub8-p4",
+            "title": "Burst Balloons|(DP-51)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/burst-balloons/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-triple-product/1"
+          },
+          {
+            "id": "s16-sub8-p5",
+            "title": "Evaluate Boolean Expression to True|(DP-52)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/parsing-a-boolean-expression/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/boolean-parenthesization5610/1"
+          },
+          {
+            "id": "s16-sub8-p6",
+            "title": "Palindrome Partitioning - II|(DP-53)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/palindrome-partitioning-ii/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/palindromic-patitioning4845/1"
+          },
+          {
+            "id": "s16-sub8-p7",
+            "title": "Partition Array for Maximum Sum|(DP-54)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/partition-array-for-maximum-sum/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/partition-array-for-maximum-sum/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 9,
+        "subStepTitle": "DP on Squares",
+        "problems": [
+          {
+            "id": "s16-sub9-p1",
+            "title": "Maximum Rectangle Area with all 1's|(DP-55)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/maximal-rectangle/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/max-rectangle/1"
+          },
+          {
+            "id": "s16-sub9-p2",
+            "title": "Count Square Submatrices with All Ones|(DP-56)",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/count-square-submatrices-with-all-ones/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 17,
+    "stepTitle": "Tries",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Theory",
+        "problems": [
+          {
+            "id": "s17-sub1-p1",
+            "title": "Implement TRIE | INSERT | SEARCH | STARTSWITH",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/trie-insert-and-search0651/1"
+          }
+        ]
+      },
+      {
+        "subStepNo": 2,
+        "subStepTitle": "Problems",
+        "problems": [
+          {
+            "id": "s17-sub2-p1",
+            "title": "Implement Trie - 2 (Prefix Tree)",
+            "difficulty": "Hard",
+            "lcLink": "https://www.naukri.com/code360/problems/implement-trie_1387095",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/trie-delete/1"
+          },
+          {
+            "id": "s17-sub2-p2",
+            "title": "Longest String with All Prefixes",
+            "difficulty": "Medium",
+            "lcLink": "https://www.naukri.com/code360/problems/complete-string_2687860",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-common-prefix-in-an-array5129/1"
+          },
+          {
+            "id": "s17-sub2-p3",
+            "title": "Number of Distinct Substrings in a String",
+            "difficulty": "Hard",
+            "lcLink": "https://www.naukri.com/code360/problems/count-distinct-substrings_985292",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/count-of-distinct-substrings/1"
+          },
+          {
+            "id": "s17-sub2-p4",
+            "title": "Bit PreRequisites for TRIE Problems",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/bitwise-operators-1597314674--135255/1"
+          },
+          {
+            "id": "s17-sub2-p5",
+            "title": "Maximum XOR of two numbers in an array",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/maximum-xor-of-two-numbers-in-an-array/0"
+          },
+          {
+            "id": "s17-sub2-p6",
+            "title": "Maximum XOR With an Element From Array",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/maximum-xor-with-an-element-from-array/1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stepNo": 18,
+    "stepTitle": "Strings",
+    "subSteps": [
+      {
+        "subStepNo": 1,
+        "subStepTitle": "Hard Problems",
+        "problems": [
+          {
+            "id": "s18-sub1-p1",
+            "title": "Minimum number of bracket reversals needed to make an expression balanced",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/count-the-reversals0401/1"
+          },
+          {
+            "id": "s18-sub1-p2",
+            "title": "Count and say",
+            "difficulty": "Medium",
+            "lcLink": "https://leetcode.com/problems/count-and-say/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/decode-the-pattern1138/1"
+          },
+          {
+            "id": "s18-sub1-p3",
+            "title": "Hashing In Strings | Theory",
+            "difficulty": "Medium",
+            "lcLink": null,
+            "gfgLink": "https://www.geeksforgeeks.org/problems/implement-strstr/1"
+          },
+          {
+            "id": "s18-sub1-p4",
+            "title": "Rabin Karp",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/repeated-string-match/discuss/416144/Rabin-Karp-algorithm-C%2B%2B-implementation",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/31272eef104840f7430ad9fd1d43b434a4b9596b/1"
+          },
+          {
+            "id": "s18-sub1-p5",
+            "title": "Z-Function",
+            "difficulty": "Easy",
+            "lcLink": "https://leetcode.com/problems/implement-strstr/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/8dcd25918295847b4ced54055eae35a8501181c1/1"
+          },
+          {
+            "id": "s18-sub1-p6",
+            "title": "KMP algo / LPS(pi) array",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/implement-strstr/",
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/search-pattern0205/1"
+          },
+          {
+            "id": "s18-sub1-p7",
+            "title": "Shortest Palindrome",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/shortest-palindrome/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/minimum-characters-to-be-added-at-front-to-make-string-palindrome/1"
+          },
+          {
+            "id": "s18-sub1-p8",
+            "title": "Longest happy prefix",
+            "difficulty": "Hard",
+            "lcLink": "https://leetcode.com/problems/longest-happy-prefix/",
+            "gfgLink": "https://www.geeksforgeeks.org/problems/longest-prefix-suffix2527/1"
+          },
+          {
+            "id": "s18-sub1-p9",
+            "title": "Count palindromic subsequence in given string",
+            "difficulty": "Hard",
+            "lcLink": null,
+            "gfgLink": "https://practice.geeksforgeeks.org/problems/count-palindromic-subsequences/1"
+          }
+        ]
+      }
+    ]
+  }
+]
